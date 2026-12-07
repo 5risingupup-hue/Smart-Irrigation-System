@@ -19,3 +19,11 @@ venv/
 .vscode/
 .idea/
 *.log
+
+@'
+
+/generate_token.py
+/logo.png
+/开题答辩.pptx
+/智能灌溉系统_开题答辩演讲稿.docx
+'@ | Out-File -FilePath .gitignore -Append -Encoding utf8
