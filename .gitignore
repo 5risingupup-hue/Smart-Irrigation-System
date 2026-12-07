@@ -1,0 +1,21 @@
+# Sensitive configurations
+config.ini
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.sqlite3
+*.db
+*.sqlite
+
+# Python cache and dependencies
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE and logs
+.vscode/
+.idea/
+*.log
